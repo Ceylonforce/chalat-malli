@@ -75,9 +75,26 @@ export default function Footer() {
         </div>
 
         {/* Bottom Copyright Row */}
-        <div className="mt-12 flex flex-col gap-3 border-t border-cream/10 pt-8 text-xs text-cream/55 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {year} Chalat Malli (චාලට් මල්ලි). All rights reserved.</p>
-          <p className="font-sinhala">ශ්‍රී ලාංකික ගමේ සුවඳත් එක්ක ✨</p>
+        <div className="mt-12 flex flex-col gap-5 border-t border-cream/10 pt-8 text-xs text-cream/55 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex flex-col gap-1.5 sm:flex-row sm:items-center sm:gap-4">
+            <p>© {year} Chalat Malli (චාලට් මල්ලි). All rights reserved.</p>
+            <span className="hidden sm:inline text-cream/20">•</span>
+            <p className="font-sinhala">ශ්‍රී ලාංකික ගමේ සුවඳත් එක්ක ✨</p>
+          </div>
+
+          {/* Designed & Developed by Ceylonforce */}
+          <div className="flex items-center gap-2.5">
+            <span className="text-[11px] font-medium tracking-[0.12em] uppercase text-cream/55">
+              Designed &amp; Developed by
+            </span>
+            <Image
+              src="/images/ceylonforce-logo.png"
+              alt="Ceylonforce"
+              width={113}
+              height={40}
+              className="h-7 w-auto object-contain opacity-90 transition-opacity duration-300 hover:opacity-100"
+            />
+          </div>
         </div>
       </div>
     </footer>
