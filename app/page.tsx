@@ -3,7 +3,7 @@
 import { MotionConfig } from "framer-motion";
 import SmoothScroll from "@/components/SmoothScroll";
 import CustomCursor from "@/components/CustomCursor";
-import Preloader from "@/components/Preloader";
+import ScrollRunner from "@/components/ScrollRunner";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
@@ -25,7 +25,7 @@ export default function Home() {
         />
 
         <CustomCursor />
-        <Preloader />
+        <ScrollRunner />
         <Navbar />
 
         <main>
