@@ -2,17 +2,18 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { YouTubeIcon } from "./YouTubeIcon";
 import { CHANNEL_URL } from "@/data/videos";
 
 const NAV_LINKS = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Videos", href: "#videos" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Connect", href: "#connect" },
+  { label: "Home", href: "/#home" },
+  { label: "About", href: "/#about" },
+  { label: "Videos", href: "/#videos" },
+  { label: "Gallery", href: "/#gallery" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function Navbar() {
@@ -45,8 +46,8 @@ export default function Navbar() {
           }`}
         >
           {/* Brand Mark */}
-          <a
-            href="#home"
+          <Link
+            href="/#home"
             className="flex items-center gap-2.5 group"
             aria-label="Chalat Malli Home"
           >
@@ -72,13 +73,13 @@ export default function Navbar() {
                 Chalat Malli
               </span>
             </span>
-          </a>
+          </Link>
 
           {/* Desktop Links */}
           <ul className="hidden md:flex items-center gap-1">
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
-                <a
+                <Link
                   href={link.href}
                   className={`rounded-full px-4 py-2 text-sm font-medium transition-colors duration-200 ${
                     scrolled
@@ -87,7 +88,7 @@ export default function Navbar() {
                   }`}
                 >
                   {link.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
@@ -144,13 +145,13 @@ export default function Navbar() {
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.06 * idx, duration: 0.35 }}
                 >
-                  <a
+                  <Link
                     href={link.href}
                     onClick={() => setMenuOpen(false)}
                     className="font-display text-4xl italic text-cream hover:text-sun transition-colors"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </motion.li>
               ))}
             </ul>

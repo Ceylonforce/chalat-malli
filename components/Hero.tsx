@@ -150,7 +150,7 @@ const SET_PUNCHLINES = [
     pop: "FRESH DROP!",
   },
   {
-    si: "සතුටින් ඉන්න බොක්කා — ජීවිතේ ලස්සනයි!",
+    si: "සතුටින් ඉන්න බොක්ක — ජීවිතේ ලස්සනයි!",
     en: "Always smiling, always relatable, always Chalat Malli.",
     pop: "NEXT ROUND!",
   },
@@ -437,9 +437,8 @@ export default function Hero() {
                   )}
 
                   <div
-                    className={`relative aspect-[3/4] w-full overflow-hidden rounded-[1.25rem] sm:rounded-[2rem] border-2 bg-forest-dark shadow-[0_26px_60px_-18px_rgba(0,0,0,0.88)] ${
-                      isCenter ? "border-cream/95" : "border-cream/35"
-                    }`}
+                    className={`relative aspect-[3/4] w-full overflow-hidden rounded-[1.25rem] sm:rounded-[2rem] border-2 bg-forest-dark shadow-[0_26px_60px_-18px_rgba(0,0,0,0.88)] ${isCenter ? "border-cream/95" : "border-cream/35"
+                      }`}
                   >
                     <AnimatePresence mode="wait">
                       <motion.div
@@ -527,11 +526,10 @@ export default function Hero() {
                       type="button"
                       onClick={() => goToSet(idx)}
                       aria-label={`Show portrait set ${idx + 1}`}
-                      className={`h-2.5 rounded-full transition-all duration-300 ${
-                        isActive
+                      className={`h-2.5 rounded-full transition-all duration-300 ${isActive
                           ? "w-8 bg-sun"
                           : "w-2.5 bg-cream/30 hover:bg-cream/65"
-                      }`}
+                        }`}
                     />
                   );
                 })}

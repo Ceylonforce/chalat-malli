@@ -9,7 +9,7 @@ const PHRASES = [
   "ආයුබෝවන් බොක්කලා!",
   "ගමේ කතා",
   "හිනා කතා",
-  "බොක්කා!",
+  "බොක්ක!",
   "චාලට් මල්ලි",
   "Village Laughs",
 ];
@@ -79,7 +79,7 @@ export default function Signature() {
         </div>
       </div>
 
-      {/* Centerpiece Oversized "බොක්කා!" */}
+      {/* Centerpiece Oversized "බොක්ක!" */}
       <div className="relative mx-auto flex max-w-6xl flex-col items-center justify-center px-5 text-center sm:px-8">
         <motion.p
           initial={{ opacity: 0, y: 14 }}
@@ -116,7 +116,7 @@ export default function Signature() {
           className="will-change-transform select-none py-2 sm:py-4"
         >
           <span className="block font-sinhala text-[clamp(4.4rem,19vw,14rem)] font-black leading-[0.95] tracking-tight text-cream drop-shadow-[0_14px_0_rgba(7,6,6,0.45)]">
-            බොක්කා!
+            බොක්ක!
           </span>
         </div>
 

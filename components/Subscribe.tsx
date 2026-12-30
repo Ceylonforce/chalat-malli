@@ -50,7 +50,7 @@ export default function Subscribe() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="font-sinhala text-[clamp(2.2rem,6vw,4.5rem)] font-black leading-[1.18] tracking-tight text-cream"
         >
-          බොක්කා,{" "}
+          බොක්ක,{" "}
           <span className="text-sun">Subscribe</span> කරලා යමු නේද?
         </motion.h2>
 
