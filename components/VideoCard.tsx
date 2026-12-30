@@ -36,7 +36,7 @@ export default function VideoCard({
         ease: [0.22, 1, 0.36, 1],
       }}
       data-cursor={hasRealVideo ? "PLAY" : "YOUTUBE"}
-      className="group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-forest/10 bg-cream-deep/65 transition-all duration-500 hover:-translate-y-1.5 hover:border-terracotta/40 hover:shadow-[0_24px_50px_-22px_rgba(24,61,44,0.35)]"
+      className="group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-forest/10 bg-cream-deep/65 transition-all duration-500 hover:-translate-y-1.5 hover:border-terracotta/40 hover:shadow-[0_24px_50px_-22px_rgba(7,6,6,0.35)]"
     >
       {/* Thumbnail Viewport */}
       <div
@@ -78,7 +78,7 @@ export default function VideoCard({
 
         {/* Center YouTube Play Button */}
         <div className="absolute inset-0 flex items-center justify-center">
-          <span className="flex h-16 w-16 items-center justify-center rounded-full bg-terracotta text-cream shadow-[0_12px_32px_rgba(0,0,0,0.45)] transition-all duration-300 group-hover:scale-110 group-hover:bg-sun group-hover:text-forest-dark">
+          <span className="flex h-16 w-16 items-center justify-center rounded-full bg-terracotta text-cream shadow-[0_12px_32px_rgba(0,0,0,0.45)] transition-all duration-300 group-hover:scale-110 group-hover:bg-cream group-hover:text-terracotta">
             <Play className="h-6 w-6 fill-current translate-x-0.5" />
           </span>
         </div>

@@ -1,27 +1,27 @@
 @import "tailwindcss";
 
 :root {
-  --cream: #F6F0E5;
-  --cream-deep: #ECE2D0;
-  --forest: #183D2C;
-  --forest-dark: #102A1E;
-  --earth: #795438;
-  --terracotta: #C66B43;
-  --terracotta-dark: #A95430;
-  --charcoal: #20201D;
-  --sun: #F2C65D;
+  --cream: #F8F6F4;
+  --cream-deep: #EFECE9;
+  --forest: #141111;
+  --forest-dark: #070606;
+  --earth: #615656;
+  --terracotta: #C00D12;
+  --terracotta-dark: #8E080C;
+  --charcoal: #121010;
+  --sun: #E11D25;
 }
 
 @theme inline {
-  --color-cream: #F6F0E5;
-  --color-cream-deep: #ECE2D0;
-  --color-forest: #183D2C;
-  --color-forest-dark: #102A1E;
-  --color-earth: #795438;
-  --color-terracotta: #C66B43;
-  --color-terracotta-dark: #A95430;
-  --color-charcoal: #20201D;
-  --color-sun: #F2C65D;
+  --color-cream: #F8F6F4;
+  --color-cream-deep: #EFECE9;
+  --color-forest: #141111;
+  --color-forest-dark: #070606;
+  --color-earth: #615656;
+  --color-terracotta: #C00D12;
+  --color-terracotta-dark: #8E080C;
+  --color-charcoal: #121010;
+  --color-sun: #E11D25;
 
   --font-sinhala: var(--font-noto-sinhala), "Noto Sans Sinhala", sans-serif;
   --font-display: var(--font-fraunces), Georgia, serif;
@@ -46,8 +46,8 @@ body {
 
 /* Custom selection styling */
 ::selection {
-  background-color: #F2C65D;
-  color: #183D2C;
+  background-color: #C00D12;
+  color: #F8F6F4;
 }
 
 /* Subtle 35mm cinema grain overlay */

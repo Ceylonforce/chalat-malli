@@ -65,7 +65,7 @@ export default function VideoModal({ video, onClose }: VideoModalProps) {
                   href={`https://www.youtube.com/watch?v=${video.youtubeId}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full bg-cream/10 px-3.5 py-2 text-xs font-semibold text-cream hover:bg-sun hover:text-forest-dark transition-colors"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-cream/10 px-3.5 py-2 text-xs font-semibold text-cream hover:bg-terracotta hover:text-cream transition-colors"
                 >
                   <ExternalLink className="h-3.5 w-3.5" />
                   <span className="hidden sm:inline">YouTube</span>

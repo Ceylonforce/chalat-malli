@@ -105,7 +105,7 @@ export default function Preloader() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.6, duration: 0.35 }}
             aria-label="Skip loading animation"
-            className="absolute bottom-6 right-6 z-10 inline-flex items-center gap-2 rounded-full border border-cream/30 bg-forest-dark/55 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-cream backdrop-blur-md transition-colors hover:border-sun hover:bg-sun hover:text-forest-dark"
+            className="absolute bottom-6 right-6 z-10 inline-flex items-center gap-2 rounded-full border border-cream/30 bg-forest-dark/55 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-cream backdrop-blur-md transition-colors hover:border-terracotta hover:bg-terracotta hover:text-cream"
           >
             <span>Skip</span>
             <ArrowRight className="h-3.5 w-3.5" />

@@ -98,7 +98,7 @@ export default function VideoGallery() {
             target="_blank"
             rel="noopener noreferrer"
             cursorLabel="YOUTUBE"
-            className="inline-flex items-center gap-3 rounded-full bg-forest px-9 py-4 font-sinhala text-base font-bold text-cream shadow-[0_18px_40px_-14px_rgba(24,61,44,0.55)] transition-colors duration-300 hover:bg-terracotta"
+            className="inline-flex items-center gap-3 rounded-full bg-forest px-9 py-4 font-sinhala text-base font-bold text-cream shadow-[0_18px_40px_-14px_rgba(7,6,6,0.55)] transition-colors duration-300 hover:bg-terracotta"
           >
             <YouTubeIcon className="h-5 w-5 text-sun" />
             <span>තව වීඩියෝ බලන්න</span>

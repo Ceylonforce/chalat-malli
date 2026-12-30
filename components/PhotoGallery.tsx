@@ -129,7 +129,7 @@ export default function PhotoGallery() {
               onClick={() => setActiveIndex(idx)}
               data-cursor="VIEW"
               aria-label={`Open ${img.alt}`}
-              className="group relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-2xl bg-cream-deep shadow-[0_12px_30px_-18px_rgba(24,61,44,0.35)] focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta lg:mb-5"
+              className="group relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-2xl bg-cream-deep shadow-[0_12px_30px_-18px_rgba(7,6,6,0.35)] focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta lg:mb-5"
             >
               <Image
                 src={img.src}

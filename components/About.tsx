@@ -62,7 +62,7 @@ export default function About() {
               className="absolute -bottom-4 -right-4 h-full w-full rounded-[2rem] bg-forest/90"
             />
 
-            <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[2rem] bg-cream-deep shadow-[0_24px_60px_-24px_rgba(24,61,44,0.45)]">
+            <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[2rem] bg-cream-deep shadow-[0_24px_60px_-24px_rgba(7,6,6,0.45)]">
               <motion.div
                 style={{ y: imgY }}
                 className="relative h-[114%] w-full -top-[7%]"
@@ -94,7 +94,7 @@ export default function About() {
             <motion.div
               style={{ rotate: stampRotate }}
               aria-hidden="true"
-              className="absolute -left-5 -top-5 hidden sm:flex h-24 w-24 flex-col items-center justify-center rounded-full border-2 border-dashed border-forest bg-sun text-forest-dark shadow-lg"
+              className="absolute -left-5 -top-5 hidden sm:flex h-24 w-24 flex-col items-center justify-center rounded-full border-2 border-dashed border-cream/70 bg-terracotta text-cream shadow-lg"
             >
               <span className="font-sinhala text-xs font-black">හිනා</span>
               <span className="text-[9px] font-bold uppercase tracking-[0.2em]">

@@ -56,7 +56,7 @@ export default function Footer() {
               href={CHANNEL_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-cream/5 px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-cream transition-colors duration-300 hover:border-sun hover:bg-sun hover:text-forest-dark"
+              className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-cream/5 px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-cream transition-colors duration-300 hover:border-terracotta hover:bg-terracotta hover:text-cream"
             >
               <YouTubeIcon className="h-4 w-4" />
               <span>{CHANNEL_HANDLE}</span>

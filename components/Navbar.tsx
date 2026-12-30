@@ -40,7 +40,7 @@ export default function Navbar() {
           aria-label="Primary navigation"
           className={`flex w-full max-w-6xl items-center justify-between rounded-full px-5 py-3 transition-all duration-500 ${
             scrolled
-              ? "bg-cream/90 text-forest shadow-[0_12px_40px_-14px_rgba(24,61,44,0.28)] ring-1 ring-forest/10 backdrop-blur-md"
+              ? "bg-cream/90 text-forest shadow-[0_12px_40px_-14px_rgba(7,6,6,0.28)] ring-1 ring-forest/10 backdrop-blur-md"
               : "bg-forest-dark/25 text-cream ring-1 ring-cream/15 backdrop-blur-sm"
           }`}
         >
@@ -101,7 +101,7 @@ export default function Navbar() {
               className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold uppercase tracking-[0.12em] transition-all duration-300 ${
                 scrolled
                   ? "bg-terracotta text-cream hover:bg-forest"
-                  : "bg-sun text-forest-dark hover:bg-cream"
+                  : "bg-terracotta text-cream hover:bg-cream hover:text-forest-dark"
               }`}
             >
               <YouTubeIcon className="h-4 w-4" />

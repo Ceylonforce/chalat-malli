@@ -174,7 +174,7 @@ export default function Hero() {
           <MagneticButton
             href="#videos"
             cursorLabel="WATCH"
-            className="inline-flex items-center gap-2.5 rounded-full bg-terracotta px-8 py-4 text-sm font-bold uppercase tracking-[0.12em] text-cream shadow-[0_14px_34px_-10px_rgba(198,107,67,0.75)] transition-colors duration-300 hover:bg-sun hover:text-forest-dark"
+            className="inline-flex items-center gap-2.5 rounded-full bg-terracotta px-8 py-4 text-sm font-bold uppercase tracking-[0.12em] text-cream shadow-[0_14px_34px_-10px_rgba(192,13,18,0.75)] transition-colors duration-300 hover:bg-cream hover:text-forest-dark"
           >
             <Play className="h-4 w-4 fill-current" />
             <span>Watch Videos</span>

@@ -77,7 +77,7 @@ export default function Subscribe() {
             target="_blank"
             rel="noopener noreferrer"
             cursorLabel="SUBSCRIBE"
-            className="group inline-flex items-center gap-3 rounded-full bg-terracotta px-10 py-5 text-sm sm:text-base font-extrabold uppercase tracking-[0.14em] text-cream shadow-[0_20px_50px_-14px_rgba(198,107,67,0.85)] transition-colors duration-300 hover:bg-sun hover:text-forest-dark"
+            className="group inline-flex items-center gap-3 rounded-full bg-terracotta px-10 py-5 text-sm sm:text-base font-extrabold uppercase tracking-[0.14em] text-cream shadow-[0_20px_50px_-14px_rgba(192,13,18,0.8)] transition-colors duration-300 hover:bg-cream hover:text-forest-dark"
           >
             <YouTubeIcon className="h-5 w-5" />
             <span>SUBSCRIBE ON YOUTUBE</span>

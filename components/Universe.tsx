@@ -8,7 +8,7 @@ import { UNIVERSE_CATEGORIES } from "@/data/videos";
 
 const ACCENT_RING = {
   terracotta: "bg-terracotta text-cream",
-  sun: "bg-sun text-forest-dark",
+  sun: "bg-sun text-cream",
   forest: "bg-forest text-sun",
   earth: "bg-earth text-cream",
 };
@@ -157,7 +157,7 @@ export default function Universe() {
 
                   <div className="absolute inset-x-6 bottom-6 flex items-end justify-between gap-4">
                     <div>
-                      <span className="inline-block rounded-full bg-sun px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.2em] text-forest-dark">
+                      <span className="inline-block rounded-full bg-terracotta px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.2em] text-cream">
                         Chapter {active.index}
                       </span>
                       <p className="mt-2 font-sinhala text-2xl sm:text-3xl font-black text-cream">
