@@ -61,7 +61,7 @@ export default function Subscribe() {
           transition={{ duration: 0.7, delay: 0.14 }}
           className="mt-6 max-w-2xl font-sinhala text-lg sm:text-xl font-medium leading-relaxed text-cream/90"
         >
-          අලුත්ම ගමේ කතා සහ හිනා පිරුණු වීඩියෝ බලන්න අපේ YouTube Channel එකත්
+          අලුත්ම හිනා පිරුණු වීඩියෝ බලන්න අපේ YouTube Channel එකත්
           එක්ක එකතු වෙන්න.
         </motion.p>
 
