@@ -1,65 +1,236 @@
 export const CHANNEL_URL = "https://www.youtube.com/@chalatmalli";
 export const CHANNEL_HANDLE = "@chalatmalli";
+export const CHANNEL_ID = "UCAUZZDrPDh2X2xgy0pjQhzA";
 
 export interface VideoItem {
   id: string;
-  /** Real YouTube video ID (e.g. "dQw4w9WgXcQ"). Leave empty string for editable placeholder slots. */
+  /** Real YouTube video ID (e.g. "XdZAopGDSgU"). */
   youtubeId: string;
   /** Display title shown on the card and modal. */
   title: string;
-  /** Short subtitle or thematic tag (e.g. "ගමේ කතා"). */
+  /** Short subtitle or metadata tag (e.g. views · published date). */
   category: string;
-  /** Duration string such as "08:24" when known; leave empty if not yet added. */
+  /** Duration string such as "4:52". */
   duration?: string;
-  /** Optional custom thumbnail path in /public/images/ — falls back to YouTube maxres thumbnail when youtubeId is set. */
+  /** Optional custom thumbnail path — falls back to YouTube hqdefault thumbnail when youtubeId is set. */
   thumbnail?: string;
   /** Marks clearly editable placeholder entries until real YouTube video IDs are supplied. */
   isPlaceholder?: boolean;
 }
 
 /**
- * Editable video gallery data.
- * To publish real episodes, replace `youtubeId` with the actual YouTube video ID,
- * update `title`, `category`, and `duration`, and set `isPlaceholder: false`.
- *
- * No fabricated video IDs, titles, view counts, or thumbnails are used here.
+ * Real videos fetched directly from youtube.com/@chalatmalli/videos.
  */
 export const VIDEOS: VideoItem[] = [
   {
-    id: "slot-01",
-    youtubeId: "",
-    title: "අලුත් වීඩියෝ එක මෙතැනට",
-    category: "Featured Episode · Editable Slot",
-    duration: "",
-    thumbnail: "/images/gallery/moment-03.jpg",
-    isPlaceholder: true,
+    id: "yt-01",
+    youtubeId: "XdZAopGDSgU",
+    title: "නෝනගෙ බර බරේ - චාලට් මල්ලි - chalat malli",
+    category: "39K views · 6d ago",
+    duration: "4:52",
   },
   {
-    id: "slot-02",
-    youtubeId: "",
-    title: "ගමේ කතා — වීඩියෝ අංක 02",
-    category: "Village Skit · Editable Slot",
-    duration: "",
-    thumbnail: "/images/gallery/moment-04.jpg",
-    isPlaceholder: true,
+    id: "yt-02",
+    youtubeId: "iBONCG7wg9A",
+    title: "පෝය Trip 🤣 - චාලට් මල්ලි - chalat malli - poya trip",
+    category: "30K views · 4w ago",
+    duration: "4:39",
   },
   {
-    id: "slot-03",
-    youtubeId: "",
-    title: "හිනා කතා — වීඩියෝ අංක 03",
-    category: "Comedy Story · Editable Slot",
-    duration: "",
-    thumbnail: "/images/universe-courtyard.jpg",
-    isPlaceholder: true,
+    id: "yt-03",
+    youtubeId: "n-GIKOTv4kM",
+    title: "චූං මල්ලි 🍞 - චාලට් මල්ලි - chalat malli",
+    category: "47K views · 1mo ago",
+    duration: "3:03",
   },
   {
-    id: "slot-04",
-    youtubeId: "",
-    title: "එදිනෙදා ජීවිතේ — වීඩියෝ අංක 04",
-    category: "Everyday Life · Editable Slot",
-    duration: "",
-    thumbnail: "/images/universe-everyday.jpg",
-    isPlaceholder: true,
+    id: "yt-04",
+    youtubeId: "-00TcGJjNFM",
+    title: "නැන්දම්මේ.... / Chalat Malli / චාලට් මල්ලි ( ඇය සැබවින්ම විසේකාරියක් )",
+    category: "129K views · 2mo ago",
+    duration: "15:06",
+  },
+  {
+    id: "yt-05",
+    youtubeId: "RWeYPWU-ZWA",
+    title: "ගමේ ආදරේ සමග සූර සරදියෙල් - චාලට් මල්ලි - chalat malli",
+    category: "51K views · 3mo ago",
+    duration: "4:36",
+  },
+  {
+    id: "yt-06",
+    youtubeId: "FgX9Ia7ZAkw",
+    title: "Boot එක 💔 - චාලට් මල්ලි - chalat malli",
+    category: "59K views · 3mo ago",
+    duration: "3:02",
+  },
+  {
+    id: "yt-07",
+    youtubeId: "BU5SYVcAMZo",
+    title: "ෆාතිමා 2 🧕❤️ - චාලට් මල්ලි - Chalat Malli",
+    category: "43K views · 4mo ago",
+    duration: "3:50",
+  },
+  {
+    id: "yt-08",
+    youtubeId: "X3sGw-MLCcA",
+    title: "තරිඳු 👹 - චාලට් මල්ලි - tharindu - chalat malli",
+    category: "52K views · 4mo ago",
+    duration: "3:04",
+  },
+  {
+    id: "yt-09",
+    youtubeId: "Vpdp3GvgYbo",
+    title: "ෆාතිමා 🧕 - චාලට් මල්ලි - Fathima - chalat malli",
+    category: "44K views · 5mo ago",
+    duration: "3:07",
+  },
+  {
+    id: "yt-10",
+    youtubeId: "pZaLD4uOq1c",
+    title: "කසිප්පු රාණී 2 - චාලට් මල්ලි - chalat malli ( අහිංසක තමයි අංගුලිමාල වෙන්නේ )",
+    category: "90K views · 5mo ago",
+    duration: "4:44",
+  },
+  {
+    id: "yt-11",
+    youtubeId: "OzbDa_i5P7Y",
+    title: "කසිප්පු රාණී 😎 - චාලට් මල්ලි - chalat malli ( අහිංසකගේ ආදර කතාව )",
+    category: "64K views · 6mo ago",
+    duration: "3:13",
+  },
+  {
+    id: "yt-12",
+    youtubeId: "OrQm-_wEkD4",
+    title: "කුලී ගෙවල් - චාලට් මල්ලි - chalat malli ( නැන්දම්මා එක්ක බැ බොක්ක 😂 )",
+    category: "106K views · 6mo ago",
+    duration: "4:48",
+  },
+  {
+    id: "yt-13",
+    youtubeId: "8p_H8M5MZIE",
+    title: "තණ්හාව - චාලට් මල්ලි - chalat malli - මේ සෑම දේට වඩා මනුෂ්‍යත්වය තමයි වටින්නේ",
+    category: "528K views · 6mo ago",
+    duration: "15:16",
+  },
+  {
+    id: "yt-14",
+    youtubeId: "x_LA_uRHlGE",
+    title: "ඊර්ෂ්‍යාව 😂 - චාලට් මල්ලි - chalat malli",
+    category: "67K views · 7mo ago",
+    duration: "3:02",
+  },
+  {
+    id: "yt-15",
+    youtubeId: "otfT-ovuBhA",
+    title: "සීනිකුරුල්ලා 🥖 - චාලට් මල්ලි - chalat malli - sinikurulla",
+    category: "154K views · 7mo ago",
+    duration: "3:47",
+  },
+  {
+    id: "yt-16",
+    youtubeId: "GDhoF_C5EA4",
+    title: "විසේකාරී 💁‍♀ / Wisekari - චාලට් මල්ලි - Chalat Malli ( පුදුම විසයක් තියෙන්නේ )",
+    category: "50K views · 7mo ago",
+    duration: "2:25",
+  },
+  {
+    id: "yt-17",
+    youtubeId: "RgaED6jej9I",
+    title: "මහා බක්මහ උළෙල 🤣 - චාලට් මල්ලි - chalat malli - මේක බලන්නම ඕන",
+    category: "52K views · 8mo ago",
+    duration: "2:29",
+  },
+  {
+    id: "yt-18",
+    youtubeId: "0eC5QEhhgx0",
+    title: "පාළු ගෙදර 🏚️ - චාලට් මල්ලි - chalat malli - the ghost house",
+    category: "79K views · 8mo ago",
+    duration: "6:03",
+  },
+  {
+    id: "yt-19",
+    youtubeId: "OejWav0pcV8",
+    title: "Trip එක 2 😁 - චාලට් මල්ලි - chalat malli - Leisure land ❤️👍",
+    category: "76K views · 8mo ago",
+    duration: "3:34",
+  },
+  {
+    id: "yt-20",
+    youtubeId: "2c3DiyavMKE",
+    title: "මාකුඹුර ආවා 😉 - චාලට් මල්ලි - chalat malli",
+    category: "56K views · 9mo ago",
+    duration: "1:56",
+  },
+  {
+    id: "yt-21",
+    youtubeId: "AvBkKNqgU3g",
+    title: "වෙඩිම ( the wedding ) 😁 - චාලට් මල්ලි - chalat malli",
+    category: "116K views · 9mo ago",
+    duration: "2:30",
+  },
+  {
+    id: "yt-22",
+    youtubeId: "LNXCjdNi0n4",
+    title: "මඩොල් දූව ❤️🙏 - චාලට් මල්ලි - chalat malli",
+    category: "84K views · 9mo ago",
+    duration: "2:54",
+  },
+  {
+    id: "yt-23",
+    youtubeId: "kbi3teKNXeo",
+    title: "ගලගෙදර වම්බටු ගලේ වික්‍රමය 😎 - චාලට් මල්ලි - chalat malli",
+    category: "61K views · 9mo ago",
+    duration: "3:01",
+  },
+  {
+    id: "yt-24",
+    youtubeId: "SsvVQYUVhNc",
+    title: "කූඹීයෝ 2 🐜 - චාලට් මල්ලි - Koobiyo 2 - chalat malli",
+    category: "102K views · 10mo ago",
+    duration: "5:39",
+  },
+  {
+    id: "yt-25",
+    youtubeId: "wqzrQPHUMeY",
+    title: "ලව් ( LOVE ) ❤️ - චාලට් මල්ලි - chalat malli",
+    category: "194K views · 10mo ago",
+    duration: "11:54",
+  },
+  {
+    id: "yt-26",
+    youtubeId: "6aZnctWL2Es",
+    title: "හදිස්සියෙම මොරටුවට ආවා බොක්ක 🥹 - චාලට් මල්ලි - chalat malli - Moratuwa",
+    category: "26K views · 1y ago",
+    duration: "1:12",
+  },
+  {
+    id: "yt-27",
+    youtubeId: "Zs0y9YmmjSs",
+    title: "සීසර් අක්කා 🚘 - චාලට් මල්ලි - chalat malli ( වාහනයක් උස්සන්න ඕන නම් කියන්න බොක්ක 😉👊)",
+    category: "85K views · 1y ago",
+    duration: "4:15",
+  },
+  {
+    id: "yt-28",
+    youtubeId: "85LcjPeQPWw",
+    title: "සඳකැන් අයියා 😘 - චාලට් මල්ලි - chalat malli",
+    category: "99K views · 1y ago",
+    duration: "6:06",
+  },
+  {
+    id: "yt-29",
+    youtubeId: "pTlhdZEJWow",
+    title: "චාලට් මල්ලි ( එක පෙලට part 2 ) 😉 - chalat malli - චාලට් මල්ලි",
+    category: "242K views · 1y ago",
+    duration: "11:10",
+  },
+  {
+    id: "yt-30",
+    youtubeId: "B1lmvoSsMdw",
+    title: "වැල්ලෙ දේවාලෙ ❤️🙏 - චාලට් මල්ලි - chalat malli - මේ පාර වැල්ලෙ දේවාලෙ ගිය සෙට් එක කෝ",
+    category: "91K views · 1y ago",
+    duration: "4:27",
   },
 ];
 

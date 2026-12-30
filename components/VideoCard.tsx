@@ -60,13 +60,13 @@ export default function VideoCard({
         <div className="absolute inset-0 bg-gradient-to-t from-forest-dark/80 via-forest-dark/20 to-transparent transition-opacity duration-300 group-hover:opacity-90" />
 
         {/* Top Row Badges */}
-        <div className="absolute inset-x-4 top-4 flex items-center justify-between gap-2">
-          <span className="rounded-full bg-forest-dark/70 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-sun backdrop-blur-sm">
-            {hasRealVideo ? video.category : "Editable Slot"}
+        <div className="absolute inset-x-3.5 top-3.5 flex items-center justify-between gap-2">
+          <span className="rounded-full bg-forest-dark/75 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-cream backdrop-blur-sm">
+            {hasRealVideo ? "YouTube" : "Editable Slot"}
           </span>
 
           {video.duration ? (
-            <span className="rounded-full bg-charcoal/80 px-2.5 py-1 text-[11px] font-semibold text-cream tabular-nums backdrop-blur-sm">
+            <span className="rounded-full bg-charcoal/85 px-2.5 py-1 text-[11px] font-semibold text-cream tabular-nums backdrop-blur-sm">
               {video.duration}
             </span>
           ) : !hasRealVideo ? (
@@ -85,12 +85,12 @@ export default function VideoCard({
       </div>
 
       {/* Card Body */}
-      <div className="flex flex-1 flex-col justify-between gap-3 p-5 sm:p-6">
+      <div className="flex flex-1 flex-col justify-between gap-3 p-4 sm:p-5">
         <div>
-          <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-earth">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-earth">
             {video.category}
           </p>
-          <h3 className="mt-2 font-sinhala text-xl sm:text-2xl font-bold leading-snug text-forest transition-colors group-hover:text-terracotta">
+          <h3 className="mt-1.5 line-clamp-2 font-sinhala text-base sm:text-lg font-bold leading-snug text-forest transition-colors group-hover:text-terracotta">
             {video.title}
           </h3>
         </div>
