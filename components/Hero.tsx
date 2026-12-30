@@ -133,27 +133,11 @@ const PORTRAIT_SETS: [PortraitItem, PortraitItem, PortraitItem][] = [
   [PORTRAIT_POOL[9], PORTRAIT_POOL[10], PORTRAIT_POOL[11]],
 ];
 
-const SET_PUNCHLINES = [
-  {
-    si: "ගමේ කතා, හිනා කතා... තුනම එක පාර!",
-    en: "Three wild moods at once. New trio drops every 5 seconds.",
-    pop: "BOOM! NEW TRIO",
-  },
-  {
-    si: "බයික් එකෙන් බැස්සත් නටන්න අමතක නෑ!",
-    en: "Action heroes, village legends, zero chill.",
-    pop: "SWAP! 3 MORE",
-  },
-  {
-    si: "රතු පාටයි, හිනාවයි, පොඩි ආතල් එකයි!",
-    en: "Bright vibes, big smiles, and maximum comedy energy.",
-    pop: "FRESH DROP!",
-  },
-  {
-    si: "සතුටින් ඉන්න බොක්ක — ජීවිතේ ලස්සනයි!",
-    en: "Always smiling, always relatable, always Chalat Malli.",
-    pop: "NEXT ROUND!",
-  },
+const SET_POP_BADGES = [
+  "BOOM! NEW TRIO",
+  "SWAP! 3 MORE",
+  "FRESH DROP!",
+  "NEXT ROUND!",
 ];
 
 const TICKER_ITEMS = [
@@ -181,7 +165,7 @@ export default function Hero() {
   const [cycleKey, setCycleKey] = useState(0);
 
   const currentTrio = PORTRAIT_SETS[setIndex];
-  const currentCopy = SET_PUNCHLINES[setIndex];
+  const currentPop = SET_POP_BADGES[setIndex];
 
   // Scroll parallax
   const { scrollYProgress } = useScroll({
@@ -330,26 +314,6 @@ export default function Hero() {
               </svg>
             </span>
           </motion.h1>
-
-          {/* Animated Subtitle Synced With Current Trio */}
-          <div className="mt-5 min-h-[3.6rem]">
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={`copy-${setIndex}`}
-                initial={{ opacity: 0, y: 10, filter: "blur(5px)" }}
-                animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                exit={{ opacity: 0, y: -10, filter: "blur(5px)" }}
-                transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-              >
-                <p className="font-sinhala text-base sm:text-xl font-bold text-cream/95">
-                  {currentCopy.si}
-                </p>
-                <p className="mt-1 font-display italic text-sm sm:text-base text-cream/70">
-                  {currentCopy.en}
-                </p>
-              </motion.div>
-            </AnimatePresence>
-          </div>
         </div>
 
         {/* ALL 3 PORTRAIT IMAGES VISIBLE SIMULTANEOUSLY — ALL 3 CHANGE EVERY 5 SECONDS */}
@@ -398,7 +362,7 @@ export default function Hero() {
               transition={{ type: "spring", stiffness: 280, damping: 18 }}
               className="pointer-events-none hidden sm:block absolute -right-4 -top-6 z-40 rounded-2xl border-2 border-forest-dark bg-cream px-4 py-1.5 text-xs font-black uppercase tracking-[0.12em] text-terracotta shadow-[6px_6px_0_#C00D12]"
             >
-              {currentCopy.pop}
+              {currentPop}
             </motion.div>
           </AnimatePresence>
 
