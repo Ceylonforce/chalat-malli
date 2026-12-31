@@ -1,10 +1,21 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { ArrowUp } from "lucide-react";
+import { ArrowUp, Mail } from "lucide-react";
 import Image from "next/image";
 import { YouTubeIcon } from "./YouTubeIcon";
-import { CHANNEL_HANDLE, CHANNEL_URL } from "@/data/videos";
+import {
+  FacebookIcon,
+  InstagramIcon,
+  TikTokIcon,
+  WhatsAppIcon,
+} from "./SocialIcons";
+import {
+  CHANNEL_HANDLE,
+  CHANNEL_URL,
+  CONTACT_INFO,
+  SOCIAL_LINKS,
+} from "@/data/videos";
 
 const subscribe = () => () => {};
 
@@ -51,26 +62,85 @@ export default function Footer() {
           </div>
 
           {/* Right Controls */}
-          <div className="flex flex-wrap items-center gap-4">
-            <a
-              href={CHANNEL_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-cream/5 px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-cream transition-colors duration-300 hover:border-terracotta hover:bg-terracotta hover:text-cream"
-            >
-              <YouTubeIcon className="h-4 w-4" />
-              <span>{CHANNEL_HANDLE}</span>
-            </a>
+          <div className="flex flex-col items-start gap-3 md:items-end">
+            {/* Social Media Links */}
+            <div className="flex flex-wrap items-center gap-2.5 md:justify-end">
+              <a
+                href={CHANNEL_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-cream/5 px-4 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-cream transition-colors duration-300 hover:border-terracotta hover:bg-terracotta hover:text-cream"
+              >
+                <YouTubeIcon className="h-4 w-4" />
+                <span>{CHANNEL_HANDLE}</span>
+              </a>
 
-            <button
-              type="button"
-              onClick={scrollToTop}
-              aria-label="Back to top"
-              className="inline-flex items-center gap-2 rounded-full bg-terracotta px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-cream transition-colors duration-300 hover:bg-cream hover:text-forest-dark"
-            >
-              <ArrowUp className="h-4 w-4" />
-              <span>Top</span>
-            </button>
+              <a
+                href={SOCIAL_LINKS.tiktok.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chalat Malli on TikTok"
+                className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-cream/5 px-4 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-cream transition-colors duration-300 hover:border-terracotta hover:bg-terracotta hover:text-cream"
+              >
+                <TikTokIcon className="h-4 w-4" />
+                <span>{SOCIAL_LINKS.tiktok.label}</span>
+              </a>
+
+              <a
+                href={SOCIAL_LINKS.facebook.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chalat Malli on Facebook"
+                className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-cream/5 px-4 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-cream transition-colors duration-300 hover:border-terracotta hover:bg-terracotta hover:text-cream"
+              >
+                <FacebookIcon className="h-4 w-4" />
+                <span>{SOCIAL_LINKS.facebook.label}</span>
+              </a>
+
+              <a
+                href={SOCIAL_LINKS.instagram.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chalat Malli on Instagram"
+                className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-cream/5 px-4 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-cream transition-colors duration-300 hover:border-terracotta hover:bg-terracotta hover:text-cream"
+              >
+                <InstagramIcon className="h-4 w-4" />
+                <span>{SOCIAL_LINKS.instagram.label}</span>
+              </a>
+            </div>
+
+            {/* Contact Placeholders & Back to Top */}
+            <div className="flex flex-wrap items-center gap-2.5 md:justify-end">
+              <a
+                href={CONTACT_INFO.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-cream/5 px-4 py-2.5 text-xs font-semibold tracking-[0.06em] text-cream transition-colors duration-300 hover:border-terracotta hover:bg-terracotta hover:text-cream"
+              >
+                <WhatsAppIcon className="h-4 w-4" />
+                <span>{CONTACT_INFO.whatsappDisplay}</span>
+              </a>
+
+              <a
+                href={`mailto:${CONTACT_INFO.email}`}
+                aria-label="Email"
+                className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-cream/5 px-4 py-2.5 text-xs font-semibold tracking-[0.04em] text-cream transition-colors duration-300 hover:border-terracotta hover:bg-terracotta hover:text-cream"
+              >
+                <Mail className="h-4 w-4" />
+                <span>{CONTACT_INFO.email}</span>
+              </a>
+
+              <button
+                type="button"
+                onClick={scrollToTop}
+                aria-label="Back to top"
+                className="inline-flex items-center gap-2 rounded-full bg-terracotta px-5 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-cream transition-colors duration-300 hover:bg-cream hover:text-forest-dark"
+              >
+                <ArrowUp className="h-4 w-4" />
+                <span>Top</span>
+              </button>
+            </div>
           </div>
         </div>
 

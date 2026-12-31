@@ -2,6 +2,31 @@ export const CHANNEL_URL = "https://www.youtube.com/@chalatmalli";
 export const CHANNEL_HANDLE = "@chalatmalli";
 export const CHANNEL_ID = "UCAUZZDrPDh2X2xgy0pjQhzA";
 
+export const SOCIAL_LINKS = {
+  tiktok: {
+    label: "TikTok",
+    handle: "@chalat_malli_2.0",
+    url: "https://www.tiktok.com/@chalat_malli_2.0?_r=1&_t=ZS-9Cg52ucPjBV",
+  },
+  facebook: {
+    label: "Facebook",
+    handle: "Chalat Malli",
+    url: "https://www.facebook.com/share/1AFyykeiNG/?mibextid=wwXIfr",
+  },
+  instagram: {
+    label: "Instagram",
+    handle: "@chalat_malli",
+    url: "https://www.instagram.com/chalat_malli?hvrq=MWp3MmJiZDgzZ2w2Nw==",
+  },
+} as const;
+
+// Placeholder contact details — replace with final bulk WhatsApp number and email
+export const CONTACT_INFO = {
+  whatsappDisplay: "+94 77 000 0000",
+  whatsappUrl: "https://wa.me/94770000000",
+  email: "contact@chalatmalli.lk",
+} as const;
+
 export interface VideoItem {
   id: string;
   /** Real YouTube video ID (e.g. "XdZAopGDSgU"). */
