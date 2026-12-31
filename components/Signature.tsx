@@ -53,7 +53,7 @@ export default function Signature() {
     <section
       ref={sectionRef}
       aria-label="Signature expression"
-      className="relative overflow-hidden bg-terracotta pt-24 pb-60 sm:pt-32 sm:pb-72 text-cream"
+      className="relative overflow-hidden bg-terracotta pt-3 pb-60 sm:pb-72 text-cream"
     >
       {/* Decorative subtle top/bottom border */}
       <div
@@ -65,8 +65,8 @@ export default function Signature() {
         className="pointer-events-none absolute inset-x-0 bottom-0 h-3 bg-forest-dark/30"
       />
 
-      {/* Top Kinetic Ticker */}
-      <div className="mb-12 overflow-hidden border-y border-cream/25 py-3">
+      {/* Top Kinetic Ticker — flush where the dark-red border meets the light-red section */}
+      <div className="mb-20 sm:mb-28 overflow-hidden border-b border-cream/25 py-3">
         <div className="flex w-max animate-marquee items-center gap-8 whitespace-nowrap">
           {[...PHRASES, ...PHRASES, ...PHRASES].map((word, idx) => (
             <span
