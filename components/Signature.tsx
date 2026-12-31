@@ -164,7 +164,7 @@ export default function Signature() {
           aria-hidden="true"
           animate={{ y: [0, 12, 0], rotate: [7, 4, 7] }}
           transition={{ duration: 5.2, repeat: Infinity, ease: "easeInOut" }}
-          className="hidden md:inline-flex absolute right-10 bottom-10 z-10 rounded-full bg-cream px-5 py-2 font-sinhala text-sm font-bold text-forest-dark shadow-xl"
+          className="hidden md:inline-flex absolute right-10 -bottom-[60px] z-10 rounded-full bg-cream px-5 py-2 font-sinhala text-sm font-bold text-forest-dark shadow-xl"
         >
           කොහොමද කතාව?
         </motion.span>
