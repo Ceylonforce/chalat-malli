@@ -155,7 +155,7 @@ export default function Signature() {
           aria-hidden="true"
           animate={{ y: [0, -10, 0], rotate: [-6, -3, -6] }}
           transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
-          className="hidden md:inline-flex absolute left-10 top-[184px] z-10 rounded-full bg-forest-dark px-5 py-2 font-sinhala text-sm font-bold text-cream shadow-xl"
+          className="hidden md:inline-flex absolute left-10 top-[264px] z-10 rounded-full bg-forest-dark px-5 py-2 font-sinhala text-sm font-bold text-cream shadow-xl"
         >
           අඩෝ!
         </motion.span>
