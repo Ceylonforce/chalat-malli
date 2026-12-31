@@ -12,6 +12,7 @@ import {
   X,
 } from "lucide-react";
 import { GALLERY_IMAGES } from "@/data/gallery";
+import RedAmbientBackdrop from "./RedAmbientBackdrop";
 
 type Filter = "all" | "studio" | "moments";
 
@@ -132,15 +133,8 @@ export default function PhotoGallery() {
       id="gallery"
       className="relative overflow-hidden bg-cream py-24 sm:py-32 text-charcoal"
     >
-      {/* Subtle playful ambient crimson dot glow */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 top-16 h-80 w-80 rounded-full bg-terracotta/10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-24 bottom-24 h-72 w-72 rounded-full bg-sun/8 blur-3xl"
-      />
+      {/* Animated red ambient accents on the cream backdrop */}
+      <RedAmbientBackdrop variant="gallery" />
 
       <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
         {/* Header */}

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { MessageCircleHeart, Sparkles } from "lucide-react";
 import { PERSONALITY_TRAITS } from "@/data/videos";
+import RedAmbientBackdrop from "./RedAmbientBackdrop";
 
 export default function About() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -22,15 +23,8 @@ export default function About() {
       ref={sectionRef}
       className="relative overflow-hidden bg-cream py-24 sm:py-32 lg:py-40 text-charcoal"
     >
-      {/* Subtle decorative palm-leaf line graphic */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 top-16 h-96 w-96 rounded-full bg-sun/15 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-24 bottom-12 h-80 w-80 rounded-full bg-terracotta/10 blur-3xl"
-      />
+      {/* Animated red ambient accents on the cream backdrop */}
+      <RedAmbientBackdrop variant="about" />
 
       <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
         {/* Top Section Tag */}

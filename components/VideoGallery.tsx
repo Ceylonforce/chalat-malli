@@ -8,6 +8,7 @@ import { CHANNEL_URL, VIDEOS, VideoItem } from "@/data/videos";
 import VideoCard from "./VideoCard";
 import VideoModal from "./VideoModal";
 import MagneticButton from "./MagneticButton";
+import RedAmbientBackdrop from "./RedAmbientBackdrop";
 
 export default function VideoGallery() {
   const [selectedVideo, setSelectedVideo] = useState<VideoItem | null>(null);
@@ -28,7 +29,8 @@ export default function VideoGallery() {
       id="videos"
       className="relative overflow-hidden bg-cream-deep/50 py-24 sm:py-32 text-charcoal"
     >
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+      <RedAmbientBackdrop variant="videos" />
+      <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         {/* Header Row */}
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end mb-10">
           <div>
