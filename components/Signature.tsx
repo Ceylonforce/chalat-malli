@@ -125,16 +125,6 @@ export default function Signature() {
 
         {/* Text Layer (shifted lower while character stays centered behind) */}
         <div className="relative z-10 flex flex-col items-center translate-y-28 sm:translate-y-36">
-          <motion.p
-            initial={{ opacity: 0, y: 14 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.5 }}
-            transition={{ duration: 0.55 }}
-            className="mb-4 text-xs font-extrabold uppercase tracking-[0.28em] text-cream/85 drop-shadow-[0_2px_8px_rgba(7,6,6,0.45)]"
-          >
-            05 · Signature Callout
-          </motion.p>
-
           {/* GSAP Scrubbed Giant Wordmark */}
           <div
             ref={giantWordRef}
