@@ -40,7 +40,7 @@ export default function Subscribe() {
           className="mb-6 inline-flex items-center gap-2 rounded-full border border-sun/40 bg-forest-dark/60 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.22em] text-sun backdrop-blur-sm"
         >
           <YouTubeIcon className="h-4 w-4" />
-          <span>06 · Join {CHANNEL_HANDLE}</span>
+          <span>Join {CHANNEL_HANDLE}</span>
         </motion.div>
 
         <motion.h2

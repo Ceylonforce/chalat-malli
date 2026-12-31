@@ -41,7 +41,7 @@ export default function VideoGallery() {
             >
               <span className="h-[2px] w-10 bg-terracotta" />
               <span className="text-xs font-bold uppercase tracking-[0.24em] text-earth">
-                03 · YouTube Library · {VIDEOS.length} Videos
+                YouTube Library · {VIDEOS.length} Videos
               </span>
             </motion.div>
 

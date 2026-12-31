@@ -39,7 +39,7 @@ export default function Universe() {
             <div className="mb-4 flex items-center gap-3">
               <span className="h-[2px] w-10 bg-sun" />
               <span className="text-xs font-bold uppercase tracking-[0.24em] text-sun">
-                04 · Thematic Universe
+                Thematic Universe
               </span>
             </div>
             <h2 className="font-sinhala text-3xl sm:text-5xl font-black leading-[1.18] text-cream">

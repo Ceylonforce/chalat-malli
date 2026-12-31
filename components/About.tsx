@@ -43,7 +43,7 @@ export default function About() {
         >
           <span className="h-[2px] w-10 bg-terracotta" />
           <span className="text-xs font-bold uppercase tracking-[0.24em] text-earth">
-            02 · Meet the World
+            Meet the World
           </span>
         </motion.div>
 
