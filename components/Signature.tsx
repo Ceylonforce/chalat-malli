@@ -53,7 +53,7 @@ export default function Signature() {
     <section
       ref={sectionRef}
       aria-label="Signature expression"
-      className="relative overflow-hidden bg-terracotta pt-24 pb-44 sm:pt-32 sm:pb-52 text-cream"
+      className="relative overflow-hidden bg-terracotta pt-24 pb-60 sm:pt-32 sm:pb-72 text-cream"
     >
       {/* Decorative subtle top/bottom border */}
       <div
@@ -124,7 +124,7 @@ export default function Signature() {
         </motion.div>
 
         {/* Text Layer (shifted lower while character stays centered behind) */}
-        <div className="relative z-10 flex flex-col items-center translate-y-28 sm:translate-y-36">
+        <div className="relative z-10 flex flex-col items-center translate-y-44 sm:translate-y-52">
           {/* GSAP Scrubbed Giant Wordmark */}
           <div
             ref={giantWordRef}
