@@ -33,6 +33,14 @@ html {
   color: var(--charcoal);
   scroll-behavior: smooth;
   overflow-x: clip;
+  caret-color: transparent;
+}
+
+input,
+textarea,
+select,
+[contenteditable] {
+  caret-color: auto;
 }
 
 body {
@@ -42,6 +50,14 @@ body {
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  caret-color: transparent;
+}
+
+input,
+textarea,
+select,
+[contenteditable]:not([contenteditable="false"]) {
+  caret-color: auto;
 }
 
 /* Custom selection styling */
