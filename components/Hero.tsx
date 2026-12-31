@@ -274,19 +274,6 @@ export default function Hero() {
       >
         {/* Top Copy Header */}
         <div className="flex flex-col items-center text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.15 }}
-            className="mb-4 inline-flex items-center gap-2.5 rounded-full border border-cream/20 bg-forest-dark/70 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.22em] text-cream/90 backdrop-blur-md"
-          >
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-sun opacity-80" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-sun" />
-            </span>
-            <span>Sinhala Comedy · @chalatmalli</span>
-          </motion.div>
-
           <motion.h1
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
