@@ -20,10 +20,10 @@ export const SOCIAL_LINKS = {
   },
 } as const;
 
-// Placeholder contact details — replace with final bulk WhatsApp number and email
+// Contact details
 export const CONTACT_INFO = {
-  whatsappDisplay: "+94 77 000 0000",
-  whatsappUrl: "https://wa.me/94770000000",
+  whatsappDisplay: "+94 77 118 8333",
+  whatsappUrl: "https://wa.me/94771188333",
   email: "contact@chalatmalli.lk",
 } as const;
 
